@@ -1,0 +1,156 @@
+export default function CleaningBusinessWebsite() {
+  const services = [
+    {
+      title: 'Commercial Cleaning',
+      desc: 'Reliable nightly and recurring janitorial service for offices, buildings, and facilities.'
+    },
+    {
+      title: 'Airbnb Turnovers',
+      desc: 'Fast, detail-focused short-term rental cleanings with restocking and guest-ready presentation.'
+    },
+    {
+      title: 'Move-In / Move-Out',
+      desc: 'Deep cleaning for homes, apartments, and rental properties before or after occupancy.'
+    }
+  ];
+
+  const benefits = [
+    'Trusted and dependable cleaning crew',
+    'Flexible scheduling for recurring service',
+    'Detail-focused quality checks',
+    'Clear communication and easy quoting'
+  ];
+
+  return (
+    <div className="min-h-screen bg-white text-slate-900">
+      <section className="relative overflow-hidden border-b bg-gradient-to-br from-slate-50 via-white to-slate-100">
+        <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
+          <div className="grid gap-12 md:grid-cols-2 md:items-center">
+            <div>
+              <div className="mb-4 inline-flex rounded-full border px-4 py-1 text-sm font-medium text-slate-700 shadow-sm">
+                Professional Cleaning Services
+              </div>
+              <h1 className="text-4xl font-bold tracking-tight md:text-6xl">
+                Reliable cleaning for businesses, rentals, and homes.
+              </h1>
+              <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
+                We help keep commercial spaces spotless and short-term rentals guest-ready with consistent,
+                professional cleaning you can count on.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <a
+                  href="#quote"
+                  className="rounded-2xl bg-slate-900 px-6 py-3 text-sm font-semibold text-white shadow-lg transition hover:-translate-y-0.5"
+                >
+                  Get a Free Quote
+                </a>
+                <a
+                  href="#services"
+                  className="rounded-2xl border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50"
+                >
+                  View Services
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-2xl">
+                <div className="grid gap-4 sm:grid-cols-2">
+                  <div className="rounded-2xl bg-slate-50 p-5">
+                    <p className="text-sm text-slate-500">Commercial</p>
+                    <p className="mt-2 text-2xl font-bold">Nightly Service</p>
+                  </div>
+                  <div className="rounded-2xl bg-slate-50 p-5">
+                    <p className="text-sm text-slate-500">Residential</p>
+                    <p className="mt-2 text-2xl font-bold">Deep Cleaning</p>
+                  </div>
+                  <div className="rounded-2xl bg-slate-50 p-5">
+                    <p className="text-sm text-slate-500">Short-Term Rentals</p>
+                    <p className="mt-2 text-2xl font-bold">Airbnb Turnovers</p>
+                  </div>
+                  <div className="rounded-2xl bg-slate-50 p-5">
+                    <p className="text-sm text-slate-500">Response Time</p>
+                    <p className="mt-2 text-2xl font-bold">Fast Quotes</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" className="mx-auto max-w-6xl px-6 py-20">
+        <div className="mb-10 max-w-2xl">
+          <h2 className="text-3xl font-bold md:text-4xl">Our Services</h2>
+          <p className="mt-4 text-slate-600">
+            Built for businesses that need dependable recurring service and property owners who need a cleaner they can trust.
+          </p>
+        </div>
+        <div className="grid gap-6 md:grid-cols-3">
+          {services.map((service) => (
+            <div key={service.title} className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm">
+              <h3 className="text-xl font-semibold">{service.title}</h3>
+              <p className="mt-3 leading-7 text-slate-600">{service.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-slate-50 py-20">
+        <div className="mx-auto grid max-w-6xl gap-10 px-6 md:grid-cols-2 md:items-center">
+          <div>
+            <h2 className="text-3xl font-bold md:text-4xl">Why clients choose us</h2>
+            <p className="mt-4 text-slate-600">
+              We focus on consistency, communication, and quality so your property always looks its best.
+            </p>
+          </div>
+          <div className="grid gap-4">
+            {benefits.map((item) => (
+              <div key={item} className="rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-sm">
+                <p className="font-medium">{item}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="quote" className="mx-auto max-w-4xl px-6 py-20">
+        <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-xl md:p-12">
+          <div className="grid gap-10 md:grid-cols-2">
+            <div>
+              <h2 className="text-3xl font-bold">Request a quote</h2>
+              <p className="mt-4 text-slate-600">
+                Tell us what kind of cleaning you need and we’ll get back to you with pricing and availability.
+              </p>
+              <div className="mt-8 space-y-3 text-sm text-slate-600">
+                <p><span className="font-semibold text-slate-900">Phone:</span> (555) 555-5555</p>
+                <p><span className="font-semibold text-slate-900">Email:</span> hello@yourcleaningcompany.com</p>
+                <p><span className="font-semibold text-slate-900">Service Area:</span> Your City / Surrounding Areas</p>
+              </div>
+            </div>
+            <form className="grid gap-4">
+              <input className="rounded-2xl border border-slate-300 px-4 py-3 outline-none" placeholder="Name" />
+              <input className="rounded-2xl border border-slate-300 px-4 py-3 outline-none" placeholder="Phone or Email" />
+              <select className="rounded-2xl border border-slate-300 px-4 py-3 outline-none">
+                <option>Commercial Cleaning</option>
+                <option>Airbnb Turnover Cleaning</option>
+                <option>Residential Cleaning</option>
+                <option>Move-In / Move-Out Cleaning</option>
+              </select>
+              <textarea
+                className="min-h-[140px] rounded-2xl border border-slate-300 px-4 py-3 outline-none"
+                placeholder="Tell us about your property and cleaning needs"
+              />
+              <button
+                type="button"
+                className="rounded-2xl bg-slate-900 px-6 py-3 font-semibold text-white shadow-lg transition hover:-translate-y-0.5"
+              >
+                Send Request
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
